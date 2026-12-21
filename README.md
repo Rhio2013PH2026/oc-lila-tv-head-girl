@@ -10,7 +10,7 @@ Lila is an original character (OC) created by **Rhio2013PH**.
 ## About Lila
 
 - **Name:** Lila
-- **Nickname:** TV-Girl
+- **Nicknames:** Sapphire, TV-Girl
 - **Surname:** Valdez
 - **Gender:** Female
 - **Date of Birth:** May 5, 2010
